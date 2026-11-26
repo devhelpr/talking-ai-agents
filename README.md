@@ -1,4 +1,4 @@
-# Colloquy
+# Colloquy "Talking AI Agents" Desktop App
 
 Colloquy is a Tauri 2 desktop app for watching two local AI CLI agents talk. Each agent can be Codex or Claude Code, so both agents can use the same provider with different models and configuration.
 
